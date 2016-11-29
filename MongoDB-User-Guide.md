@@ -36,3 +36,9 @@ that way you dont have to type it out everythime in the cmd line
 
 Now paste in for variable value **C:\Program Files\MongoDB\Server\3.2\bin**
 now you can type mongod and it now starts up without having to navigate to the location every time. Open up another cmd line and type mongo and now ready to type commands.
+
+![](https://cloud.githubusercontent.com/assets/10612598/20725912/5e470320-b66b-11e6-9c1d-f313f23a7f46.PNG)
+
+![](https://cloud.githubusercontent.com/assets/10612598/20725917/62a1789c-b66b-11e6-93e5-eaba006585d6.PNG)
+
+This is an example of the connection to mongo
