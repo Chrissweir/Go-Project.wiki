@@ -10,7 +10,8 @@ Code snippets giving examples on how we
 In this section it explains how we thought out our project    
 # [5) Problems](https://github.com/Chrissweir/Go-Project/wiki/5.-Problems)  
 The problems we encountered during the making of our project    
-# [6) Project Management](https://github.com/Chrissweir/Go-Project/wiki/6.-Project-Management)    
+# [6) Project Management](https://github.com/Chrissweir/Go-Project/wiki/6.-Project-Management) 
+How we managed the scope of the project throughout the formation of ImageBucket   
 # [7) Conclusion](https://github.com/Chrissweir/Go-Project/wiki/7.-Conclusion)    
 Here we discuss how we found the project and problems we encountered
 # [8) References](https://github.com/Chrissweir/Go-Project/wiki/8.-References)    
