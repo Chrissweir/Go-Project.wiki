@@ -5,7 +5,9 @@ This is just a quick introduction briefly describing our project
 # [2) Technologies](https://github.com/Chrissweir/Go-Project/wiki/2.-Technologies)    
 Here we outline the technologies we used, how to go about using them and why we chose to use them    
 # [3) System Archiecture](https://github.com/Chrissweir/Go-Project/wiki/3.-System-Architecture)    
+
 # [4) Brainstorming](https://github.com/Chrissweir/Go-Project/wiki/4.-Brainstorming)  
+In this section it explains how we thought out our project    
 # [5) Problems](https://github.com/Chrissweir/Go-Project/wiki/5.-Problems)  
 # [6) Project Management](https://github.com/Chrissweir/Go-Project/wiki/6.-Project-Management)    
 # [7) Conclusion](https://github.com/Chrissweir/Go-Project/wiki/7.-Conclusion)    
