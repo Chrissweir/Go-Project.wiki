@@ -9,7 +9,10 @@ Here we outline the technologies we used, how to go about using them and why we 
 # [4) Brainstorming](https://github.com/Chrissweir/Go-Project/wiki/4.-Brainstorming)  
 In this section it explains how we thought out our project    
 # [5) Problems](https://github.com/Chrissweir/Go-Project/wiki/5.-Problems)  
+The problems we encountered during the making of our project    
 # [6) Project Management](https://github.com/Chrissweir/Go-Project/wiki/6.-Project-Management)    
 # [7) Conclusion](https://github.com/Chrissweir/Go-Project/wiki/7.-Conclusion)    
-# [8) References](https://github.com/Chrissweir/Go-Project/wiki/8.-References)
+Here we discuss how we found the project and problems we encountered
+# [8) References](https://github.com/Chrissweir/Go-Project/wiki/8.-References)    
+This is a list of the websites we referred to while researching our project
 
