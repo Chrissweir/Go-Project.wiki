@@ -1,11 +1,13 @@
-Welcome to the Go-Project wiki!    
+Welcome to the Go-Project wiki! Shown here are 9 wiki pages that displays how we went about thinking of a web application to create, the technologies we used and the steps we took in the process of developing 'ImageBucket'.
 
 # [1) Introduction](https://github.com/Chrissweir/Go-Project/wiki/1.-Introduction)    
+This is just a quick introduction briefly describing our project    
 # [2) Technologies](https://github.com/Chrissweir/Go-Project/wiki/2.-Technologies)    
+Here we outline the technologies we used, how to go about using them and why we chose to use them    
 # [3) System Archiecture](https://github.com/Chrissweir/Go-Project/wiki/3.-System-Architecture)    
 # [4) Brainstorming](https://github.com/Chrissweir/Go-Project/wiki/4.-Brainstorming)  
 # [5) Problems](https://github.com/Chrissweir/Go-Project/wiki/5.-Problems)  
 # [6) Project Management](https://github.com/Chrissweir/Go-Project/wiki/6.-Project-Management)    
-# [Conclusion](https://github.com/Chrissweir/Go-Project/wiki/7.-Conclusion)    
-# 8. [References](https://github.com/Chrissweir/Go-Project/wiki/8.-References)
+# [7) Conclusion](https://github.com/Chrissweir/Go-Project/wiki/7.-Conclusion)    
+# [8) References](https://github.com/Chrissweir/Go-Project/wiki/8.-References)
 
