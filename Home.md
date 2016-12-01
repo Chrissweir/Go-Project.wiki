@@ -1,1 +1,3 @@
-Welcome to the Go-Project wiki!
+Welcome to the Go-Project wiki!    
+[Introduction](https://github.com/Chrissweir/Go-Project/wiki/1.-Introduction)
+Here is our introduction to ImageBucket
