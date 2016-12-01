@@ -1,4 +1,4 @@
-Welcome to the Go-Project wiki! Shown here are 9 wiki pages that displays how we went about thinking of a web application to create, the technologies we used and the steps we took in the process of developing 'ImageBucket'.
+Welcome to our Go-Project wiki. Shown here are 9 wiki pages that displays how we went about thinking of a web application to create, the technologies we used and the steps we took in the process of developing 'ImageBucket'.
 
 # [1) Introduction](https://github.com/Chrissweir/Go-Project/wiki/1.-Introduction)    
 This is just a quick introduction briefly describing our project    
