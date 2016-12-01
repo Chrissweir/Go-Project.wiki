@@ -4,8 +4,8 @@ Welcome to our Go-Project wiki. Shown here are 9 wiki pages that displays how we
 This is just a quick introduction briefly describing our project    
 # [2) Technologies](https://github.com/Chrissweir/Go-Project/wiki/2.-Technologies)    
 Here we outline the technologies we used, how to go about using them and why we chose to use them    
-# [3) System Archiecture](https://github.com/Chrissweir/Go-Project/wiki/3.-System-Architecture)    
-Code snippets giving examples on how we    
+# [3) System Architecture](https://github.com/Chrissweir/Go-Project/wiki/3.-System-Architecture)    
+Code snippets giving examples on how we executed our Go-Project    
 # [4) Brainstorming](https://github.com/Chrissweir/Go-Project/wiki/4.-Brainstorming)  
 In this section it explains how we thought out our project    
 # [5) Problems](https://github.com/Chrissweir/Go-Project/wiki/5.-Problems)  
